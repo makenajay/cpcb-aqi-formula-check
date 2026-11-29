@@ -1,0 +1,41 @@
+station_id,station_name,first_seen,last_seen
+site_103,"CRRI Mathura Road, Delhi - IMD",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_104,"Burari Crossing, Delhi - IMD",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_105,"North Campus, DU, Delhi - IMD",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_106,"IGI Airport (T3), Delhi - IMD",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_107,"Pusa, Delhi - IMD",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_108,"Aya Nagar, Delhi - IMD",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_109,"Lodhi Road, Delhi - IMD",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_113,"Shadipur, Delhi - CPCB",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_114,"IHBAS, Dilshad Garden, Delhi - CPCB",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_115,"NSIT Dwarka, Delhi - CPCB",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_117,"ITO, Delhi - CPCB",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_118,"DTU, Delhi - CPCB",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_119,"Sirifort, Delhi - CPCB",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_122,"Mandir Marg, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_124,"R K Puram, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_125,"Punjabi Bagh, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1420,"Ashok Vihar, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1421,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1422,"Dwarka-Sector 8, Delhi - DPCC ",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1423,"Jahangirpuri, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 16:00:00
+site_1424,"Jawaharlal Nehru Stadium, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1425,"Major Dhyan Chand National Stadium, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1426,"Narela, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1427,"Najafgarh, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1428,"Okhla Phase-2, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1429,"Nehru Nagar, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1430,"Rohini, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1431,"Patparganj, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1432,"Sonia Vihar, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1434,"Wazirpur, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1435,"Vivek Vihar, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1560,"Bawana, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1561,"Mundka, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1562,"Sri Aurobindo Marg, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_1563,"Pusa, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_301,"Anand Vihar, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_5024,"Alipur, Delhi - DPCC",2024-01-01 00:00:00,2024-12-31 23:00:00
+site_5393,"Chandni Chowk, Delhi - IITM",2024-02-19 14:00:00,2024-12-31 15:00:00
+site_5395,"Lodhi Road, Delhi - IITM",2024-01-03 10:00:00,2024-12-31 16:00:00
+site_5852,"New Moti Bagh, Delhi - MHUA",2024-01-01 00:00:00,2024-12-31 23:00:00

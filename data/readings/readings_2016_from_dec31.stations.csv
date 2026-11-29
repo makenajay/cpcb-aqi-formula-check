@@ -1,0 +1,14 @@
+station_id,station_name,first_seen,last_seen
+kg_DL001,"ITO, Delhi - CPCB",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL002,"Shadipur, Delhi - CPCB",2016-12-31 00:00:00,2016-12-31 06:00:00
+kg_DL003,"Sirifort, Delhi - CPCB",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL005,"IHBAS, Dilshad Garden, Delhi - CPCB",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL006,"DTU, Delhi - CPCB",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL007,"Burari Crossing, Delhi - IMD",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL008,"North Campus, DU, Delhi - IMD",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL010,"CRRI Mathura Road, Delhi - IMD",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL012,"Mandir Marg, Delhi - DPCC",2016-12-31 07:00:00,2016-12-31 23:00:00
+kg_DL013,"R K Puram, Delhi - DPCC",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL014,"Punjabi Bagh, Delhi - DPCC",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL015,"Anand Vihar, Delhi - DPCC",2016-12-31 00:00:00,2016-12-31 23:00:00
+kg_DL016,"IGI Airport (T3), Delhi - IMD",2016-12-31 00:00:00,2016-12-31 23:00:00
