@@ -1,0 +1,31 @@
+Licence of the data files in data/ and results/
+
+The files in the folders data/ and results/ of this repository are made available under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0). A summary of the licence is at
+https://creativecommons.org/licenses/by-nc-sa/4.0/ and its full legal text is at
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.
+
+This licence is used because the hourly readings for 2022 are adapted from a dataset published under
+CC BY-NC-SA 4.0, and the ShareAlike term of that licence carries over to adaptations of it.
+
+The licence covers this compilation only. The hourly readings themselves were recorded and published by the
+Central Pollution Control Board (CPCB), which is their original provider, and they remain CPCB's. Anyone may
+obtain them from CPCB, or from the sources below, on those sources' own terms.
+
+Sources, which any reuse of these files should credit:
+
+1. Central Pollution Control Board (CPCB), Government of India: the original provider of every hourly station
+   reading, of the daily AQI bulletins, and of the daily city-level AQI file for Delhi for 2021.
+2. Readings from 31 December 2016 to the end of 2017: the Kaggle dataset "Delhi Air Quality: CPCB Station Data"
+   (2010 to 2026) by yug201, Version 1, https://www.kaggle.com/datasets/yug201/delhi-air-quality-cpcb-hourly-2010-2026.
+   The dataset asks users to cite CPCB as the original data provider and to cite the dataset version.
+3. Readings for 2022: the Kaggle dataset "Time series air quality data of India (2010-2023)" by abhisheksjha,
+   published under CC BY-NC-SA 4.0.
+4. Readings for 2018 to 2021, and from 2023 to 15 November 2026: CPCB's readings as compiled by the Centre for
+   Research on Energy and Clean Air (CREA), through its public data service at https://api.energyandcleanair.org.
+5. The figures in data/caqm_recited_figures.csv: the orders of the Commission for Air Quality Management (CAQM)
+   in National Capital Region and Adjoining Areas that the representation names.
+
+Changes made: each readings file keeps only the hour, the station, the pollutant and the value, and leaves out
+rows labelled in a unit other than micrograms per cubic metre. R/tools/make_readings_extract.R shows exactly how
+each file was cut from its source.
