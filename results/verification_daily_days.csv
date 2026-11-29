@@ -1,0 +1,23 @@
+pair,date,column,first,second,stations_first,stations_second,explanation
+A and B,2018-05-26,doc_page37,243.851851851852,243.888888888889,27,27,one station's sub-index differs by 1 point
+A and B,2018-05-08,doc_calc_held,216.71875,216.75,32,32,one station's sub-index differs by 1 point
+A and B,2019-02-04,doc_calc_held,300.361111111111,300.333333333333,36,36,one station's sub-index differs by 1 point
+A and B,2019-06-04,doc_calc_held,160.2,160.228571428571,35,35,one station's sub-index differs by 1 point
+A and B,2020-07-03,doc_calc_held,156.416666666667,156.388888888889,36,36,one station's sub-index differs by 1 point
+A and B,2022-04-21,doc_calc_held,328.810810810811,328.783783783784,37,37,one station's sub-index differs by 1 point
+A and B,2022-05-29,doc_calc_held,266.447368421053,266.473684210526,38,38,one station's sub-index differs by 1 point
+A and B,2024-04-06,doc_calc_held,166.179487179487,166.153846153846,39,39,one station's sub-index differs by 1 point
+A and B,2026-04-26,doc_calc_held,223.533333333333,223.555555555556,45,45,one station's sub-index differs by 1 point
+A and the office record,2026-07-09,rec_calc_hour,48.7179487179487,48.7435897435898,39,39,one station's sub-index differs by 1 point
+A and the office record,2026-10-26,rec_calc_hour,172.19298245614,172.210526315789,57,57,one station's sub-index differs by 1 point
+B and the office record,2018-05-26,doc_page37,243.888888888889,243.851851851852,27,27,one station's sub-index differs by 1 point
+B and the office record,2018-05-08,doc_calc_held,216.75,216.71875,32,32,one station's sub-index differs by 1 point
+B and the office record,2019-02-04,doc_calc_held,300.333333333333,300.361111111111,36,36,one station's sub-index differs by 1 point
+B and the office record,2019-06-04,doc_calc_held,160.228571428571,160.2,35,35,one station's sub-index differs by 1 point
+B and the office record,2020-07-03,doc_calc_held,156.388888888889,156.416666666667,36,36,one station's sub-index differs by 1 point
+B and the office record,2022-04-21,doc_calc_held,328.783783783784,328.810810810811,37,37,one station's sub-index differs by 1 point
+B and the office record,2022-05-29,doc_calc_held,266.473684210526,266.447368421053,38,38,one station's sub-index differs by 1 point
+B and the office record,2024-04-06,doc_calc_held,166.153846153846,166.179487179487,39,39,one station's sub-index differs by 1 point
+B and the office record,2026-04-26,doc_calc_held,223.555555555556,223.533333333333,45,45,one station's sub-index differs by 1 point
+B and the office record,2026-07-09,rec_calc_hour,48.7179487179487,48.7435897435898,39,39,one station's sub-index differs by 1 point
+B and the office record,2026-10-26,rec_calc_hour,172.19298245614,172.210526315789,57,57,one station's sub-index differs by 1 point

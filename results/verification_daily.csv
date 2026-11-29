@@ -1,0 +1,31 @@
+pair,column,days_with_a_figure,days_that_differ
+A and B,n_pm_stations,3606,0
+A and B,usa_all,3606,0
+A and B,n_doc_page37,3570,0
+A and B,doc_page37,3570,1
+A and B,n_rec_page37,3570,0
+A and B,rec_page37,3570,0
+A and B,n_doc_calc,3570,0
+A and B,doc_calc_held,3570,8
+A and B,n_rec_calc,3570,0
+A and B,rec_calc_hour,3570,0
+A and the office record,n_pm_stations,3606,0
+A and the office record,usa_all,3606,0
+A and the office record,n_doc_page37,3570,0
+A and the office record,doc_page37,3570,0
+A and the office record,n_rec_page37,3570,0
+A and the office record,rec_page37,3570,0
+A and the office record,n_doc_calc,3570,0
+A and the office record,doc_calc_held,3570,0
+A and the office record,n_rec_calc,3570,0
+A and the office record,rec_calc_hour,3570,2
+B and the office record,n_pm_stations,3606,0
+B and the office record,usa_all,3606,0
+B and the office record,n_doc_page37,3570,0
+B and the office record,doc_page37,3570,1
+B and the office record,n_rec_page37,3570,0
+B and the office record,rec_page37,3570,0
+B and the office record,n_doc_calc,3570,0
+B and the office record,doc_calc_held,3570,8
+B and the office record,n_rec_calc,3570,0
+B and the office record,rec_calc_hour,3570,2

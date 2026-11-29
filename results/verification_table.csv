@@ -1,0 +1,342 @@
+row,where,what,key,decimals,letter_value,A,B,result
+1,"Section on the 24-hour average, the scale",PM2.5 sub-index at 250 ug/m3,scale_pm25_index_at_250,0,400,400,400,reproduced by A and B
+2,"Section on the 24-hour average, the scale",PM2.5 concentration at which the sub-index reaches 500,scale_pm25_conc_at_500,0,380,380,380,reproduced by A and B
+3,"Section on the 24-hour average, the scale","PM2.5 sub-index at 382 ug/m3, held at 500",scale_pm25_382_held,0,500,500,500,reproduced by A and B
+4,"Section on the 24-hour average, the scale","PM2.5 sub-index at 3,800 ug/m3, held at 500",scale_pm25_3800_held,0,500,500,500,reproduced by A and B
+5,"Documents list, the AQI Calculator",1 if the calculator form gives above 500 for PM2.5 of 381 ug/m3,scale_pm25_381_above_500,0,1,1,1,reproduced by A and B
+6,"Section on the 24-hour average, PM10",PM10 sub-index at 430 ug/m3,scale_pm10_index_at_430,0,400,400,400,reproduced by A and B
+7,"Section on the 24-hour average, PM10",PM10 concentration at which the sub-index reaches 500,scale_pm10_conc_at_500,0,510,510,510,reproduced by A and B
+8,Illustration No. 1,sum of the 24 hourly concentrations,ill1_sum_conc,0,8400,8400,8400,reproduced by A and B
+9,Illustration No. 1,mean concentration,ill1_mean_conc,0,350,350,350,reproduced by A and B
+10,Illustration No. 1,"index of the mean, to one decimal",ill1_avg_first_index,1,476.9,476.9,476.9,reproduced by A and B
+11,Illustration No. 1,"index of the mean, whole number",ill1_avg_first_index,0,477,477,477,reproduced by A and B
+12,Illustration No. 1,"index of an hour at 300 ug/m3, to one decimal",ill1_hour300_index,1,438.5,438.5,438.5,reproduced by A and B
+13,Illustration No. 1,"index of an hour at 600 ug/m3, held at 500",ill1_hour600_index_held,0,500,500,500,reproduced by A and B
+14,Illustration No. 1,"sum of the hourly indices, each taken to one decimal as the letter does",ill1_hourly_sum_1dp,0,10770,10770,10770,reproduced by A and B
+15,Illustration No. 1,"mean of the hourly indices, each taken to one decimal as the letter does",ill1_hourly_mean_1dp,2,448.75,448.75,448.75,reproduced by A and B
+16,Illustration No. 1,"mean of the hourly indices, whole number",ill1_hourly_mean,0,449,449,449,reproduced by A and B
+17,Illustration No. 1,"difference, whole numbers",ill1_difference,0,28,28,28,reproduced by A and B
+18,Illustration No. 2,"mean of the hourly indices, whole number",ill2_hourly_mean,0,449,449,449,reproduced by A and B
+19,Illustration No. 2,sum of the 24 hourly concentrations,ill2_sum_conc,0,21200,21200,21200,reproduced by A and B
+20,Illustration No. 2,"mean concentration, to one decimal",ill2_mean_conc,1,883.3,883.3,883.3,reproduced by A and B
+21,"Bawana station, 20.10.2026",valid hourly PM2.5 readings in the 24 hours to 4 PM,bawana_hours,0,23,23,23,reproduced by A and B
+22,"Bawana station, 20.10.2026",1 if the hour starting 4 PM on 19 October has no reading,bawana_4pm_19oct_missing,0,1,1,1,reproduced by A and B
+23,"Bawana station, 20.10.2026",lowest hourly reading,bawana_min,0,59,59,59,reproduced by A and B
+24,"Bawana station, 20.10.2026",highest hourly reading,bawana_max,0,204,204,204,reproduced by A and B
+25,"Bawana station, 20.10.2026",sum of the hourly readings,bawana_sum,0,2947,2947,2947,reproduced by A and B
+26,"Bawana station, 20.10.2026","mean of the hourly readings, to two decimals",bawana_mean,2,128.13,128.13,128.13,reproduced by A and B
+27,"Bawana station, 20.10.2026","sub-index of the mean, page 37 form",bawana_written_p37,0,307,307,307,reproduced by A and B
+28,"Bawana station, 20.10.2026",category of that sub-index,bawana_written_category,text,Very Poor,Very Poor,Very Poor,reproduced by A and B
+29,"Bawana station, 20.10.2026","total of the 23 hourly sub-indices, page 37 form",bawana_hourly_sum_p37,0,6203,6203,6203,reproduced by A and B
+30,"Bawana station, 20.10.2026","mean of the hourly sub-indices, page 37 form",bawana_hourly_mean_p37,0,270,270,270,reproduced by A and B
+31,"Bawana station, 20.10.2026",category of that mean,bawana_hourly_category,text,Poor,Poor,Poor,reproduced by A and B
+32,"Bawana station, 20.10.2026",difference between the two whole numbers,bawana_gap,0,37,37,37,reproduced by A and B
+33,Para on the formula and the bulletin (642 of 653),days from 1 Jan 2018 to 15 Nov 2026 with the bulletin above 300 and a written-formula figure,vp_days_from2018,0,653,653,653,reproduced by A and B
+34,Para on the formula and the bulletin (642 of 653),"of those, days on which the written formula (whole number) is higher than the bulletin",vp_days_formula_higher,0,642,642,642,reproduced by A and B
+35,"Findings, second item",days from 1 Jan 2018 to 15 Nov 2026 with the bulletin above 300 and a written-formula figure,vp_days_from2018,0,653,653,653,reproduced by A and B
+36,"Findings, second item","of those, days on which the written formula (whole number) is higher than the bulletin",vp_days_formula_higher,0,642,642,642,reproduced by A and B
+37,Table 1,2026-11-09 bulletin,bulletin_2026-11-09,0,344,344,344,reproduced by A and B
+38,Table 1,"2026-11-09 hour-by-hour calculation, calculator form, each hour held at 500",hourly_calc_2026-11-09,1,347.4,347.4,347.4,reproduced by A and B
+39,Table 1,"2026-11-09 written formula, calculator form, held at 500",written_calc_2026-11-09,1,413.3,413.3,413.3,reproduced by A and B
+40,Table 1,2026-11-10 bulletin,bulletin_2026-11-10,0,299,299,299,reproduced by A and B
+41,Table 1,"2026-11-10 hour-by-hour calculation, calculator form, each hour held at 500",hourly_calc_2026-11-10,1,301.4,301.4,301.4,reproduced by A and B
+42,Table 1,"2026-11-10 written formula, calculator form, held at 500",written_calc_2026-11-10,1,320.2,320.2,320.2,reproduced by A and B
+43,Table 1,2026-11-11 bulletin,bulletin_2026-11-11,0,313,313,313,reproduced by A and B
+44,Table 1,"2026-11-11 hour-by-hour calculation, calculator form, each hour held at 500",hourly_calc_2026-11-11,1,315.2,315.2,315.2,reproduced by A and B
+45,Table 1,"2026-11-11 written formula, calculator form, held at 500",written_calc_2026-11-11,1,328.7,328.7,328.7,reproduced by A and B
+46,Table 1,2026-11-12 bulletin,bulletin_2026-11-12,0,350,350,350,reproduced by A and B
+47,Table 1,"2026-11-12 hour-by-hour calculation, calculator form, each hour held at 500",hourly_calc_2026-11-12,1,355.1,355.1,355.1,reproduced by A and B
+48,Table 1,"2026-11-12 written formula, calculator form, held at 500",written_calc_2026-11-12,1,364.1,364.1,364.1,reproduced by A and B
+49,Table 1,2026-11-13 bulletin,bulletin_2026-11-13,0,373,373,373,reproduced by A and B
+50,Table 1,"2026-11-13 hour-by-hour calculation, calculator form, each hour held at 500",hourly_calc_2026-11-13,1,380.6,380.6,380.6,reproduced by A and B
+51,Table 1,"2026-11-13 written formula, calculator form, held at 500",written_calc_2026-11-13,1,395.0,395.0,395.0,reproduced by A and B
+52,Table 1,2026-11-14 bulletin,bulletin_2026-11-14,0,367,367,367,reproduced by A and B
+53,Table 1,"2026-11-14 hour-by-hour calculation, calculator form, each hour held at 500",hourly_calc_2026-11-14,1,372.5,372.5,372.5,reproduced by A and B
+54,Table 1,"2026-11-14 written formula, calculator form, held at 500",written_calc_2026-11-14,1,378.7,378.7,378.7,reproduced by A and B
+55,Table 1,2026-11-15 bulletin,bulletin_2026-11-15,0,290,290,290,reproduced by A and B
+56,Table 1,"2026-11-15 hour-by-hour calculation, calculator form, each hour held at 500",hourly_calc_2026-11-15,1,292.2,292.2,292.2,reproduced by A and B
+57,Table 1,"2026-11-15 written formula, calculator form, held at 500",written_calc_2026-11-15,1,322.4,322.4,322.4,reproduced by A and B
+58,Para before Table 1,bulletin on 15 November 2026,bulletin_2026-11-15,0,290,290,290,reproduced by A and B
+59,Para before Table 1,"written formula on 15 November 2026, whole number",written_calc_2026-11-15,0,322,322,322,reproduced by A and B
+60,"Summary table, 1 Jan 2017 to 15 Nov 2026",calendar days,days_all_calendar,0,3606,3606,3606,reproduced by A and B
+61,"Summary table, 1 Jan 2017 to 15 Nov 2026",days counted,days_all_counted,0,3566,3566,3566,reproduced by A and B
+62,"Summary table, 1 Jan 2017 to 15 Nov 2026",days left out,days_all_left_out,0,40,40,40,reproduced by A and B
+63,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI 301 or more, bulletin",count_all_301_bulletin,0,750,750,750,reproduced by A and B
+64,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI 301 or more, USA method on India's index",count_all_301_usa,0,2103,2103,2103,reproduced by A and B
+65,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI 301 or more, written formula",count_all_301_formula,0,901,901,901,reproduced by A and B
+66,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI 301 or more, days the formula is above the line and the bulletin is not",count_all_301_formula_only,0,157,157,157,reproduced by A and B
+67,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI 401 or more, bulletin",count_all_401_bulletin,0,133,133,133,reproduced by A and B
+68,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI 401 or more, USA method on India's index",count_all_401_usa,0,1032,1032,1032,reproduced by A and B
+69,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI 401 or more, written formula",count_all_401_formula,0,230,230,230,reproduced by A and B
+70,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI 401 or more, days the formula is above the line and the bulletin is not",count_all_401_formula_only,0,97,97,97,reproduced by A and B
+71,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI above 450, bulletin",count_all_451_bulletin,0,22,22,22,reproduced by A and B
+72,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI above 450, USA method on India's index",count_all_451_usa,0,760,760,760,reproduced by A and B
+73,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI above 450, written formula",count_all_451_formula,0,81,81,81,reproduced by A and B
+74,"Summary table, 1 Jan 2017 to 15 Nov 2026","AQI above 450, days the formula is above the line and the bulletin is not",count_all_451_formula_only,0,60,60,60,reproduced by A and B
+75,"Summary table, since 1 Oct 2022",days counted,days_since2022_counted,0,1501,1501,1501,reproduced by A and B
+76,"Summary table, since 1 Oct 2022","AQI 301 or more, bulletin",count_since2022_301_bulletin,0,328,328,328,reproduced by A and B
+77,"Summary table, since 1 Oct 2022","AQI 301 or more, USA method on India's index",count_since2022_301_usa,0,892,892,892,reproduced by A and B
+78,"Summary table, since 1 Oct 2022","AQI 301 or more, written formula",count_since2022_301_formula,0,376,376,376,reproduced by A and B
+79,"Summary table, since 1 Oct 2022","AQI 301 or more, days the formula is above the line and the bulletin is not",count_since2022_301_formula_only,0,48,48,48,reproduced by A and B
+80,"Summary table, since 1 Oct 2022","AQI 401 or more, bulletin",count_since2022_401_bulletin,0,47,47,47,reproduced by A and B
+81,"Summary table, since 1 Oct 2022","AQI 401 or more, USA method on India's index",count_since2022_401_usa,0,420,420,420,reproduced by A and B
+82,"Summary table, since 1 Oct 2022","AQI 401 or more, written formula",count_since2022_401_formula,0,90,90,90,reproduced by A and B
+83,"Summary table, since 1 Oct 2022","AQI 401 or more, days the formula is above the line and the bulletin is not",count_since2022_401_formula_only,0,43,43,43,reproduced by A and B
+84,"Summary table, since 1 Oct 2022","AQI above 450, bulletin",count_since2022_451_bulletin,0,6,6,6,reproduced by A and B
+85,"Summary table, since 1 Oct 2022","AQI above 450, USA method on India's index",count_since2022_451_usa,0,296,296,296,reproduced by A and B
+86,"Summary table, since 1 Oct 2022","AQI above 450, written formula",count_since2022_451_formula,0,28,28,28,reproduced by A and B
+87,"Summary table, since 1 Oct 2022","AQI above 450, days the formula is above the line and the bulletin is not",count_since2022_451_formula_only,0,22,22,22,reproduced by A and B
+88,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025",days counted,days_court_counted,0,73,73,73,reproduced by A and B
+89,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025","AQI above 350, bulletin",count_court_351_bulletin,0,20,20,20,reproduced by A and B
+90,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025","AQI above 350, written formula",count_court_351_formula,0,22,22,22,reproduced by A and B
+91,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025","AQI above 350, days the formula is above the line and the bulletin is not",count_court_351_formula_only,0,2,2,2,reproduced by A and B
+92,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025","AQI above 400, bulletin",count_court_401_bulletin,0,6,6,6,reproduced by A and B
+93,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025","AQI above 400, written formula",count_court_401_formula,0,9,9,9,reproduced by A and B
+94,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025","AQI above 400, days the formula is above the line and the bulletin is not",count_court_401_formula_only,0,3,3,3,reproduced by A and B
+95,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025","AQI above 450, bulletin",count_court_451_bulletin,0,1,1,1,reproduced by A and B
+96,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025","AQI above 450, written formula",count_court_451_formula,0,4,4,4,reproduced by A and B
+97,"Summary table and Table 7, Court window 5 Dec 2024 to 16 Feb 2025","AQI above 450, days the formula is above the line and the bulletin is not",count_court_451_formula_only,0,3,3,3,reproduced by A and B
+98,GRAP para after the stage table (since 1 Oct 2022),"line 451, bulletin",count_since2022_451_bulletin,0,6,6,6,reproduced by A and B
+99,GRAP para after the stage table (since 1 Oct 2022),"line 451, written formula",count_since2022_451_formula,0,28,28,28,reproduced by A and B
+100,GRAP para after the stage table (since 1 Oct 2022),"line 401, bulletin",count_since2022_401_bulletin,0,47,47,47,reproduced by A and B
+101,GRAP para after the stage table (since 1 Oct 2022),"line 401, written formula",count_since2022_401_formula,0,90,90,90,reproduced by A and B
+102,GRAP para after the stage table (since 1 Oct 2022),"line 301, bulletin",count_since2022_301_bulletin,0,328,328,328,reproduced by A and B
+103,GRAP para after the stage table (since 1 Oct 2022),"line 301, written formula",count_since2022_301_formula,0,376,376,376,reproduced by A and B
+104,"Findings, third item","AQI 301 or more, days the bulletin is above the line and the formula is not, since 1 Oct 2022",count_since2022_301_bulletin_only,0,0,0,0,reproduced by A and B
+105,"Findings, third item","AQI 401 or more, days the bulletin is above the line and the formula is not, since 1 Oct 2022",count_since2022_401_bulletin_only,0,0,0,0,reproduced by A and B
+106,"Findings, third item","AQI above 450, days the bulletin is above the line and the formula is not, since 1 Oct 2022",count_since2022_451_bulletin_only,0,0,0,0,reproduced by A and B
+107,Conclusion of Comparative Analysis No. 1,"line 301, written formula",count_all_301_formula,0,901,901,901,reproduced by A and B
+108,Conclusion of Comparative Analysis No. 1,"line 301, bulletin",count_all_301_bulletin,0,750,750,750,reproduced by A and B
+109,Conclusion of Comparative Analysis No. 1,"line 301, formula above and bulletin not",count_all_301_formula_only,0,157,157,157,reproduced by A and B
+110,Conclusion of Comparative Analysis No. 1,"line 401, written formula",count_all_401_formula,0,230,230,230,reproduced by A and B
+111,Conclusion of Comparative Analysis No. 1,"line 401, bulletin",count_all_401_bulletin,0,133,133,133,reproduced by A and B
+112,Conclusion of Comparative Analysis No. 1,"line 401, formula above and bulletin not",count_all_401_formula_only,0,97,97,97,reproduced by A and B
+113,Conclusion of Comparative Analysis No. 1,"line 451, written formula",count_all_451_formula,0,81,81,81,reproduced by A and B
+114,Conclusion of Comparative Analysis No. 1,"line 451, bulletin",count_all_451_bulletin,0,22,22,22,reproduced by A and B
+115,Conclusion of Comparative Analysis No. 1,"line 451, formula above and bulletin not",count_all_451_formula_only,0,60,60,60,reproduced by A and B
+116,"Year table, AQI 301 or more","2017, bulletin",year_2017_301_bulletin,0,97,97,97,reproduced by A and B
+117,"Year table, AQI 301 or more","2017, USA method on India's index",year_2017_301_usa,0,236,236,236,reproduced by A and B
+118,"Year table, AQI 301 or more","2017, written formula",year_2017_301_formula,0,107,107,107,reproduced by A and B
+119,"Year table, AQI 301 or more","2018, bulletin",year_2018_301_bulletin,0,92,92,92,reproduced by A and B
+120,"Year table, AQI 301 or more","2018, USA method on India's index",year_2018_301_usa,0,260,260,260,reproduced by A and B
+121,"Year table, AQI 301 or more","2018, written formula",year_2018_301_formula,0,117,117,117,reproduced by A and B
+122,"Year table, AQI 301 or more","2019, bulletin",year_2019_301_bulletin,0,80,80,80,reproduced by A and B
+123,"Year table, AQI 301 or more","2019, USA method on India's index",year_2019_301_usa,0,228,228,228,reproduced by A and B
+124,"Year table, AQI 301 or more","2019, written formula",year_2019_301_formula,0,94,94,94,reproduced by A and B
+125,"Year table, AQI 301 or more","2020, bulletin",year_2020_301_bulletin,0,64,64,64,reproduced by A and B
+126,"Year table, AQI 301 or more","2020, USA method on India's index",year_2020_301_usa,0,161,161,161,reproduced by A and B
+127,"Year table, AQI 301 or more","2020, written formula",year_2020_301_formula,0,83,83,83,reproduced by A and B
+128,"Year table, AQI 301 or more","2021, bulletin",year_2021_301_bulletin,0,67,67,67,reproduced by A and B
+129,"Year table, AQI 301 or more","2021, USA method on India's index",year_2021_301_usa,0,169,169,169,reproduced by A and B
+130,"Year table, AQI 301 or more","2021, written formula",year_2021_301_formula,0,88,88,88,reproduced by A and B
+131,"Year table, AQI 301 or more","2022, bulletin",year_2022_301_bulletin,0,72,72,72,reproduced by A and B
+132,"Year table, AQI 301 or more","2022, USA method on India's index",year_2022_301_usa,0,241,241,241,reproduced by A and B
+133,"Year table, AQI 301 or more","2022, written formula",year_2022_301_formula,0,93,93,93,reproduced by A and B
+134,"Year table, AQI 301 or more","2023, bulletin",year_2023_301_bulletin,0,82,82,82,reproduced by A and B
+135,"Year table, AQI 301 or more","2023, USA method on India's index",year_2023_301_usa,0,217,217,217,reproduced by A and B
+136,"Year table, AQI 301 or more","2023, written formula",year_2023_301_formula,0,95,95,95,reproduced by A and B
+137,"Year table, AQI 301 or more","2024, bulletin",year_2024_301_bulletin,0,87,87,87,reproduced by A and B
+138,"Year table, AQI 301 or more","2024, USA method on India's index",year_2024_301_usa,0,247,247,247,reproduced by A and B
+139,"Year table, AQI 301 or more","2024, written formula",year_2024_301_formula,0,99,99,99,reproduced by A and B
+140,"Year table, AQI 301 or more","2025, bulletin",year_2025_301_bulletin,0,78,78,78,reproduced by A and B
+141,"Year table, AQI 301 or more","2025, USA method on India's index",year_2025_301_usa,0,198,198,198,reproduced by A and B
+142,"Year table, AQI 301 or more","2025, written formula",year_2025_301_formula,0,91,91,91,reproduced by A and B
+143,"Year table, AQI 301 or more","2026, bulletin",year_2026_301_bulletin,0,31,31,31,reproduced by A and B
+144,"Year table, AQI 301 or more","2026, USA method on India's index",year_2026_301_usa,0,146,146,146,reproduced by A and B
+145,"Year table, AQI 301 or more","2026, written formula",year_2026_301_formula,0,34,34,34,reproduced by A and B
+146,"Year table, AQI 301 or more","Total, bulletin",count_all_301_bulletin,0,750,750,750,reproduced by A and B
+147,"Year table, AQI 301 or more","Total, USA method on India's index",count_all_301_usa,0,2103,2103,2103,reproduced by A and B
+148,"Year table, AQI 301 or more","Total, written formula",count_all_301_formula,0,901,901,901,reproduced by A and B
+149,"Year table, AQI 301 or more","Since 1 Oct 2022, bulletin",count_since2022_301_bulletin,0,328,328,328,reproduced by A and B
+150,"Year table, AQI 301 or more","Since 1 Oct 2022, USA method on India's index",count_since2022_301_usa,0,892,892,892,reproduced by A and B
+151,"Year table, AQI 301 or more","Since 1 Oct 2022, written formula",count_since2022_301_formula,0,376,376,376,reproduced by A and B
+152,"Year table, AQI 401 or more","2017, bulletin",year_2017_401_bulletin,0,9,9,9,reproduced by A and B
+153,"Year table, AQI 401 or more","2017, USA method on India's index",year_2017_401_usa,0,139,139,139,reproduced by A and B
+154,"Year table, AQI 401 or more","2017, written formula",year_2017_401_formula,0,17,17,17,reproduced by A and B
+155,"Year table, AQI 401 or more","2018, bulletin",year_2018_401_bulletin,0,20,20,20,reproduced by A and B
+156,"Year table, AQI 401 or more","2018, USA method on India's index",year_2018_401_usa,0,143,143,143,reproduced by A and B
+157,"Year table, AQI 401 or more","2018, written formula",year_2018_401_formula,0,34,34,34,reproduced by A and B
+158,"Year table, AQI 401 or more","2019, bulletin",year_2019_401_bulletin,0,24,24,24,reproduced by A and B
+159,"Year table, AQI 401 or more","2019, USA method on India's index",year_2019_401_usa,0,97,97,97,reproduced by A and B
+160,"Year table, AQI 401 or more","2019, written formula",year_2019_401_formula,0,35,35,35,reproduced by A and B
+161,"Year table, AQI 401 or more","2020, bulletin",year_2020_401_bulletin,0,15,15,15,reproduced by A and B
+162,"Year table, AQI 401 or more","2020, USA method on India's index",year_2020_401_usa,0,70,70,70,reproduced by A and B
+163,"Year table, AQI 401 or more","2020, written formula",year_2020_401_formula,0,26,26,26,reproduced by A and B
+164,"Year table, AQI 401 or more","2021, bulletin",year_2021_401_bulletin,0,17,17,17,reproduced by A and B
+165,"Year table, AQI 401 or more","2021, USA method on India's index",year_2021_401_usa,0,85,85,85,reproduced by A and B
+166,"Year table, AQI 401 or more","2021, written formula",year_2021_401_formula,0,24,24,24,reproduced by A and B
+167,"Year table, AQI 401 or more","2022, bulletin",year_2022_401_bulletin,0,6,6,6,reproduced by A and B
+168,"Year table, AQI 401 or more","2022, USA method on India's index",year_2022_401_usa,0,137,137,137,reproduced by A and B
+169,"Year table, AQI 401 or more","2022, written formula",year_2022_401_formula,0,13,13,13,reproduced by A and B
+170,"Year table, AQI 401 or more","2023, bulletin",year_2023_401_bulletin,0,15,15,15,reproduced by A and B
+171,"Year table, AQI 401 or more","2023, USA method on India's index",year_2023_401_usa,0,101,101,101,reproduced by A and B
+172,"Year table, AQI 401 or more","2023, written formula",year_2023_401_formula,0,30,30,30,reproduced by A and B
+173,"Year table, AQI 401 or more","2024, bulletin",year_2024_401_bulletin,0,17,17,17,reproduced by A and B
+174,"Year table, AQI 401 or more","2024, USA method on India's index",year_2024_401_usa,0,116,116,116,reproduced by A and B
+175,"Year table, AQI 401 or more","2024, written formula",year_2024_401_formula,0,24,24,24,reproduced by A and B
+176,"Year table, AQI 401 or more","2025, bulletin",year_2025_401_bulletin,0,8,8,8,reproduced by A and B
+177,"Year table, AQI 401 or more","2025, USA method on India's index",year_2025_401_usa,0,93,93,93,reproduced by A and B
+178,"Year table, AQI 401 or more","2025, written formula",year_2025_401_formula,0,22,22,22,reproduced by A and B
+179,"Year table, AQI 401 or more","2026, bulletin",year_2026_401_bulletin,0,2,2,2,reproduced by A and B
+180,"Year table, AQI 401 or more","2026, USA method on India's index",year_2026_401_usa,0,51,51,51,reproduced by A and B
+181,"Year table, AQI 401 or more","2026, written formula",year_2026_401_formula,0,5,5,5,reproduced by A and B
+182,"Year table, AQI 401 or more","Total, bulletin",count_all_401_bulletin,0,133,133,133,reproduced by A and B
+183,"Year table, AQI 401 or more","Total, USA method on India's index",count_all_401_usa,0,1032,1032,1032,reproduced by A and B
+184,"Year table, AQI 401 or more","Total, written formula",count_all_401_formula,0,230,230,230,reproduced by A and B
+185,"Year table, AQI 401 or more","Since 1 Oct 2022, bulletin",count_since2022_401_bulletin,0,47,47,47,reproduced by A and B
+186,"Year table, AQI 401 or more","Since 1 Oct 2022, USA method on India's index",count_since2022_401_usa,0,420,420,420,reproduced by A and B
+187,"Year table, AQI 401 or more","Since 1 Oct 2022, written formula",count_since2022_401_formula,0,90,90,90,reproduced by A and B
+188,"Year table, AQI above 450","2017, bulletin",year_2017_451_bulletin,0,6,6,6,reproduced by A and B
+189,"Year table, AQI above 450","2017, USA method on India's index",year_2017_451_usa,0,110,110,110,reproduced by A and B
+190,"Year table, AQI above 450","2017, written formula",year_2017_451_formula,0,7,7,7,reproduced by A and B
+191,"Year table, AQI above 450","2018, bulletin",year_2018_451_bulletin,0,0,0,0,reproduced by A and B
+192,"Year table, AQI above 450","2018, USA method on India's index",year_2018_451_usa,0,113,113,113,reproduced by A and B
+193,"Year table, AQI above 450","2018, written formula",year_2018_451_formula,0,9,9,9,reproduced by A and B
+194,"Year table, AQI above 450","2019, bulletin",year_2019_451_bulletin,0,5,5,5,reproduced by A and B
+195,"Year table, AQI above 450","2019, USA method on India's index",year_2019_451_usa,0,69,69,69,reproduced by A and B
+196,"Year table, AQI above 450","2019, written formula",year_2019_451_formula,0,15,15,15,reproduced by A and B
+197,"Year table, AQI above 450","2020, bulletin",year_2020_451_bulletin,0,2,2,2,reproduced by A and B
+198,"Year table, AQI above 450","2020, USA method on India's index",year_2020_451_usa,0,53,53,53,reproduced by A and B
+199,"Year table, AQI above 450","2020, written formula",year_2020_451_formula,0,12,12,12,reproduced by A and B
+200,"Year table, AQI above 450","2021, bulletin",year_2021_451_bulletin,0,3,3,3,reproduced by A and B
+201,"Year table, AQI above 450","2021, USA method on India's index",year_2021_451_usa,0,62,62,62,reproduced by A and B
+202,"Year table, AQI above 450","2021, written formula",year_2021_451_formula,0,10,10,10,reproduced by A and B
+203,"Year table, AQI above 450","2022, bulletin",year_2022_451_bulletin,0,0,0,0,reproduced by A and B
+204,"Year table, AQI above 450","2022, USA method on India's index",year_2022_451_usa,0,96,96,96,reproduced by A and B
+205,"Year table, AQI above 450","2022, written formula",year_2022_451_formula,0,3,3,3,reproduced by A and B
+206,"Year table, AQI above 450","2023, bulletin",year_2023_451_bulletin,0,2,2,2,reproduced by A and B
+207,"Year table, AQI above 450","2023, USA method on India's index",year_2023_451_usa,0,68,68,68,reproduced by A and B
+208,"Year table, AQI above 450","2023, written formula",year_2023_451_formula,0,8,8,8,reproduced by A and B
+209,"Year table, AQI above 450","2024, bulletin",year_2024_451_bulletin,0,3,3,3,reproduced by A and B
+210,"Year table, AQI above 450","2024, USA method on India's index",year_2024_451_usa,0,81,81,81,reproduced by A and B
+211,"Year table, AQI above 450","2024, written formula",year_2024_451_formula,0,11,11,11,reproduced by A and B
+212,"Year table, AQI above 450","2025, bulletin",year_2025_451_bulletin,0,1,1,1,reproduced by A and B
+213,"Year table, AQI above 450","2025, USA method on India's index",year_2025_451_usa,0,70,70,70,reproduced by A and B
+214,"Year table, AQI above 450","2025, written formula",year_2025_451_formula,0,5,5,5,reproduced by A and B
+215,"Year table, AQI above 450","2026, bulletin",year_2026_451_bulletin,0,0,0,0,reproduced by A and B
+216,"Year table, AQI above 450","2026, USA method on India's index",year_2026_451_usa,0,38,38,38,reproduced by A and B
+217,"Year table, AQI above 450","2026, written formula",year_2026_451_formula,0,1,1,1,reproduced by A and B
+218,"Year table, AQI above 450","Total, bulletin",count_all_451_bulletin,0,22,22,22,reproduced by A and B
+219,"Year table, AQI above 450","Total, USA method on India's index",count_all_451_usa,0,760,760,760,reproduced by A and B
+220,"Year table, AQI above 450","Total, written formula",count_all_451_formula,0,81,81,81,reproduced by A and B
+221,"Year table, AQI above 450","Since 1 Oct 2022, bulletin",count_since2022_451_bulletin,0,6,6,6,reproduced by A and B
+222,"Year table, AQI above 450","Since 1 Oct 2022, USA method on India's index",count_since2022_451_usa,0,296,296,296,reproduced by A and B
+223,"Year table, AQI above 450","Since 1 Oct 2022, written formula",count_since2022_451_formula,0,28,28,28,reproduced by A and B
+224,"Note under the year tables, December 2021",hourly NO2 readings in December 2021,dec2021_no2_readings,0,37,37,37,reproduced by A and B
+225,"Note under the year tables, December 2021",hourly CO readings in December 2021,dec2021_co_readings,0,0,0,0,reproduced by A and B
+226,"Note under the year tables, December 2021",hourly ozone readings in December 2021,dec2021_o3_readings,0,0,0,0,reproduced by A and B
+227,"Note under the year tables, December 2021",hourly SO2 readings in December 2021,dec2021_so2_readings,0,0,0,0,reproduced by A and B
+228,"Note under the year tables, December 2021",bulletin days at 301 or more in December 2021,dec2021_bulletin_301,0,21,21,21,reproduced by A and B
+229,"Note under the year tables, December 2021",bulletin days at 401 or more in December 2021,dec2021_bulletin_401,0,7,7,7,reproduced by A and B
+230,"Note under the year tables, December 2021",bulletin days above 450 in December 2021,dec2021_bulletin_451,0,1,1,1,reproduced by A and B
+231,"Note under the year tables, December 2021",highest bulletin in December 2021,dec2021_bulletin_max,0,459,459,459,reproduced by A and B
+232,"Note under the year tables, December 2021",day of the month (a number from 1 to 31) in December 2021 with that figure,dec2021_bulletin_max_day,0,26,26,26,reproduced by A and B
+233,"Note under the year tables, December 2021",bulletin days at 401 or more in all of 2021,y2021_bulletin_401_all_days,0,24,24,24,reproduced by A and B
+234,"Note under the year tables, December 2021",days at 401 or more in CPCB's own daily city file for 2021,y2021_cpcb_file_401,0,24,24,24,reproduced by A and B
+235,"Note under the year tables, December 2021","hourly CO, ozone and SO2 readings in October and November 2021",octnov2021_co_o3_so2_readings,0,0,0,0,reproduced by A and B
+236,Table of the five figures before the Court,2024-11-30 bulletin,bulletin_2024-11-30,0,346,346,346,reproduced by A and B
+237,Table of the five figures before the Court,"2024-11-30 hour-by-hour, calculator form, each hour held at 500",hourly_calc_2024-11-30,1,350.7,350.7,350.7,reproduced by A and B
+238,Table of the five figures before the Court,"2024-11-30 written formula, calculator form",written_calc_2024-11-30,1,372.2,372.2,372.2,reproduced by A and B
+239,Table of the five figures before the Court,"2024-11-30 written formula, page 37 form",written_p37_2024-11-30,1,372.8,372.8,372.8,reproduced by A and B
+240,Table of the five figures before the Court,2024-12-01 bulletin,bulletin_2024-12-01,0,285,285,285,reproduced by A and B
+241,Table of the five figures before the Court,"2024-12-01 hour-by-hour, calculator form, each hour held at 500",hourly_calc_2024-12-01,1,286.0,286.0,286.0,reproduced by A and B
+242,Table of the five figures before the Court,"2024-12-01 written formula, calculator form",written_calc_2024-12-01,1,314.6,314.6,314.6,reproduced by A and B
+243,Table of the five figures before the Court,"2024-12-01 written formula, page 37 form",written_p37_2024-12-01,1,315.3,315.3,315.3,reproduced by A and B
+244,Table of the five figures before the Court,2024-12-02 bulletin,bulletin_2024-12-02,0,280,280,280,reproduced by A and B
+245,Table of the five figures before the Court,"2024-12-02 hour-by-hour, calculator form, each hour held at 500",hourly_calc_2024-12-02,1,282.2,282.2,282.2,reproduced by A and B
+246,Table of the five figures before the Court,"2024-12-02 written formula, calculator form",written_calc_2024-12-02,1,305.5,305.5,305.5,reproduced by A and B
+247,Table of the five figures before the Court,"2024-12-02 written formula, page 37 form",written_p37_2024-12-02,1,306.3,306.3,306.3,reproduced by A and B
+248,Table of the five figures before the Court,2024-12-03 bulletin,bulletin_2024-12-03,0,268,268,268,reproduced by A and B
+249,Table of the five figures before the Court,"2024-12-03 hour-by-hour, calculator form, each hour held at 500",hourly_calc_2024-12-03,1,268.0,268.0,268.0,reproduced by A and B
+250,Table of the five figures before the Court,"2024-12-03 written formula, calculator form",written_calc_2024-12-03,1,293.0,293.0,293.0,reproduced by A and B
+251,Table of the five figures before the Court,"2024-12-03 written formula, page 37 form",written_p37_2024-12-03,1,293.5,293.5,293.5,reproduced by A and B
+252,Table of the five figures before the Court,2024-12-04 bulletin,bulletin_2024-12-04,0,178,178,178,reproduced by A and B
+253,Table of the five figures before the Court,"2024-12-04 hour-by-hour, calculator form, each hour held at 500",hourly_calc_2024-12-04,1,177.4,177.4,177.4,reproduced by A and B
+254,Table of the five figures before the Court,"2024-12-04 written formula, calculator form",written_calc_2024-12-04,1,177.8,177.8,177.8,reproduced by A and B
+255,Table of the five figures before the Court,"2024-12-04 written formula, page 37 form",written_p37_2024-12-04,1,178.4,178.4,178.4,reproduced by A and B
+256,Table of the figures recited in CAQM's orders,2024-12-05 CPCB's 4 PM bulletin,bulletin_2024-12-05,0,165,165,165,reproduced by A and B
+257,Table of the figures recited in CAQM's orders,"2024-12-05 written formula, calculator form, held at 500, whole number",written_calc_2024-12-05,0,163,163,163,reproduced by A and B
+258,Table of the figures recited in CAQM's orders,2024-12-16 CPCB's 4 PM bulletin,bulletin_2024-12-16,0,379,379,379,reproduced by A and B
+259,Table of the figures recited in CAQM's orders,"2024-12-16 written formula, calculator form, held at 500, whole number",written_calc_2024-12-16,0,400,400,400,reproduced by A and B
+260,Table of the figures recited in CAQM's orders,2024-12-24 CPCB's 4 PM bulletin,bulletin_2024-12-24,0,369,369,369,reproduced by A and B
+261,Table of the figures recited in CAQM's orders,"2024-12-24 written formula, calculator form, held at 500, whole number",written_calc_2024-12-24,0,374,374,374,reproduced by A and B
+262,Table of the figures recited in CAQM's orders,2024-12-27 CPCB's 4 PM bulletin,bulletin_2024-12-27,0,353,353,353,reproduced by A and B
+263,Table of the figures recited in CAQM's orders,"2024-12-27 written formula, calculator form, held at 500, whole number",written_calc_2024-12-27,0,368,368,368,reproduced by A and B
+264,Table of the figures recited in CAQM's orders,2025-01-03 CPCB's 4 PM bulletin,bulletin_2025-01-03,0,371,371,371,reproduced by A and B
+265,Table of the figures recited in CAQM's orders,"2025-01-03 written formula, calculator form, held at 500, whole number",written_calc_2025-01-03,0,379,379,379,reproduced by A and B
+266,Table of the figures recited in CAQM's orders,2025-01-05 CPCB's 4 PM bulletin,bulletin_2025-01-05,0,339,339,339,reproduced by A and B
+267,Table of the figures recited in CAQM's orders,"2025-01-05 written formula, calculator form, held at 500, whole number",written_calc_2025-01-05,0,354,354,354,reproduced by A and B
+268,Table of the figures recited in CAQM's orders,2025-01-08 CPCB's 4 PM bulletin,bulletin_2025-01-08,0,297,297,297,reproduced by A and B
+269,Table of the figures recited in CAQM's orders,"2025-01-08 written formula, calculator form, held at 500, whole number",written_calc_2025-01-08,0,303,303,303,reproduced by A and B
+270,Table of the figures recited in CAQM's orders,2025-01-09 CPCB's 4 PM bulletin,bulletin_2025-01-09,0,357,357,357,reproduced by A and B
+271,Table of the figures recited in CAQM's orders,"2025-01-09 written formula, calculator form, held at 500, whole number",written_calc_2025-01-09,0,382,382,382,reproduced by A and B
+272,Table of the figures recited in CAQM's orders,2025-01-12 CPCB's 4 PM bulletin,bulletin_2025-01-12,0,278,278,278,reproduced by A and B
+273,Table of the figures recited in CAQM's orders,"2025-01-12 written formula, calculator form, held at 500, whole number",written_calc_2025-01-12,0,286,286,286,reproduced by A and B
+274,Table of the figures recited in CAQM's orders,2025-01-14 CPCB's 4 PM bulletin,bulletin_2025-01-14,0,275,275,275,reproduced by A and B
+275,Table of the figures recited in CAQM's orders,"2025-01-14 written formula, calculator form, held at 500, whole number",written_calc_2025-01-14,0,281,281,281,reproduced by A and B
+276,Table of the figures recited in CAQM's orders,2025-01-15 CPCB's 4 PM bulletin,bulletin_2025-01-15,0,386,386,386,reproduced by A and B
+277,Table of the figures recited in CAQM's orders,"2025-01-15 written formula, calculator form, held at 500, whole number",written_calc_2025-01-15,0,413,413,413,reproduced by A and B
+278,Table of the figures recited in CAQM's orders,2025-01-16 CPCB's 4 PM bulletin,bulletin_2025-01-16,0,302,302,302,reproduced by A and B
+279,Table of the figures recited in CAQM's orders,"2025-01-16 written formula, calculator form, held at 500, whole number",written_calc_2025-01-16,0,312,312,312,reproduced by A and B
+280,Table of the figures recited in CAQM's orders,2025-01-17 CPCB's 4 PM bulletin,bulletin_2025-01-17,0,289,289,289,reproduced by A and B
+281,Table of the figures recited in CAQM's orders,"2025-01-17 written formula, calculator form, held at 500, whole number",written_calc_2025-01-17,0,309,309,309,reproduced by A and B
+282,Table of the figures recited in CAQM's orders,2025-01-28 CPCB's 4 PM bulletin,bulletin_2025-01-28,0,276,276,276,reproduced by A and B
+283,Table of the figures recited in CAQM's orders,"2025-01-28 written formula, calculator form, held at 500, whole number",written_calc_2025-01-28,0,277,277,277,reproduced by A and B
+284,Table of the figures recited in CAQM's orders,2025-01-29 CPCB's 4 PM bulletin,bulletin_2025-01-29,0,365,365,365,reproduced by A and B
+285,Table of the figures recited in CAQM's orders,"2025-01-29 written formula, calculator form, held at 500, whole number",written_calc_2025-01-29,0,392,392,392,reproduced by A and B
+286,Table of the figures recited in CAQM's orders,2025-02-03 CPCB's 4 PM bulletin,bulletin_2025-02-03,0,286,286,286,reproduced by A and B
+287,Table of the figures recited in CAQM's orders,"2025-02-03 written formula, calculator form, held at 500, whole number",written_calc_2025-02-03,0,286,286,286,reproduced by A and B
+288,Table of the figures recited in CAQM's orders,2025-02-24 CPCB's 4 PM bulletin,bulletin_2025-02-24,0,186,186,186,reproduced by A and B
+289,Table of the figures recited in CAQM's orders,"2025-02-24 written formula, calculator form, held at 500, whole number",written_calc_2025-02-24,0,187,187,187,reproduced by A and B
+290,Table of the figures recited in CAQM's orders,2025-05-16 CPCB's 4 PM bulletin,bulletin_2025-05-16,0,278,278,278,reproduced by A and B
+291,Table of the figures recited in CAQM's orders,"2025-05-16 written formula, calculator form, held at 500, whole number",written_calc_2025-05-16,0,277,277,277,reproduced by A and B
+292,Table of the figures recited in CAQM's orders,2025-11-10 CPCB's 4 PM bulletin,bulletin_2025-11-10,0,362,362,362,reproduced by A and B
+293,Table of the figures recited in CAQM's orders,"2025-11-10 written formula, calculator form, held at 500, whole number",written_calc_2025-11-10,0,381,381,381,reproduced by A and B
+294,Table of the figures recited in CAQM's orders,2025-12-10 CPCB's 4 PM bulletin,bulletin_2025-12-10,0,259,259,259,reproduced by A and B
+295,Table of the figures recited in CAQM's orders,"2025-12-10 written formula, calculator form, held at 500, whole number",written_calc_2025-12-10,0,280,280,280,reproduced by A and B
+296,Table of the figures recited in CAQM's orders,2025-12-11 CPCB's 4 PM bulletin,bulletin_2025-12-11,0,307,307,307,reproduced by A and B
+297,Table of the figures recited in CAQM's orders,"2025-12-11 written formula, calculator form, held at 500, whole number",written_calc_2025-12-11,0,327,327,327,reproduced by A and B
+298,Table of the figures recited in CAQM's orders,2025-12-12 CPCB's 4 PM bulletin,bulletin_2025-12-12,0,349,349,349,reproduced by A and B
+299,Table of the figures recited in CAQM's orders,"2025-12-12 written formula, calculator form, held at 500, whole number",written_calc_2025-12-12,0,376,376,376,reproduced by A and B
+300,Table of the figures recited in CAQM's orders,2025-12-13 CPCB's 4 PM bulletin,bulletin_2025-12-13,0,431,431,431,reproduced by A and B
+301,Table of the figures recited in CAQM's orders,"2025-12-13 written formula, calculator form, held at 500, whole number",written_calc_2025-12-13,0,465,465,465,reproduced by A and B
+302,Table of the figures recited in CAQM's orders,2026-01-16 CPCB's 4 PM bulletin,bulletin_2026-01-16,0,354,354,354,reproduced by A and B
+303,Table of the figures recited in CAQM's orders,"2026-01-16 written formula, calculator form, held at 500, whole number",written_calc_2026-01-16,0,361,361,361,reproduced by A and B
+304,Table of the figures recited in CAQM's orders,2026-01-17 CPCB's 4 PM bulletin,bulletin_2026-01-17,0,400,400,400,reproduced by A and B
+305,Table of the figures recited in CAQM's orders,"2026-01-17 written formula, calculator form, held at 500, whole number",written_calc_2026-01-17,0,441,441,441,reproduced by A and B
+306,Table of the figures recited in CAQM's orders,2026-10-20 CPCB's 4 PM bulletin,bulletin_2026-10-20,0,179,179,179,reproduced by A and B
+307,Table of the figures recited in CAQM's orders,"2026-10-20 written formula, calculator form, held at 500, whole number",written_calc_2026-10-20,0,180,180,180,reproduced by A and B
+308,Table of the figures recited in CAQM's orders,2026-10-21 CPCB's 4 PM bulletin,bulletin_2026-10-21,0,245,245,245,reproduced by A and B
+309,Table of the figures recited in CAQM's orders,"2026-10-21 written formula, calculator form, held at 500, whole number",written_calc_2026-10-21,0,264,264,264,reproduced by A and B
+310,Table of the figures recited in CAQM's orders,2026-10-31 CPCB's 4 PM bulletin,bulletin_2026-10-31,0,117,117,117,reproduced by A and B
+311,Table of the figures recited in CAQM's orders,"2026-10-31 written formula, calculator form, held at 500, whole number",written_calc_2026-10-31,0,121,121,121,reproduced by A and B
+312,Table of the figures recited in CAQM's orders,2026-11-01 CPCB's 4 PM bulletin,bulletin_2026-11-01,0,261,261,261,reproduced by A and B
+313,Table of the figures recited in CAQM's orders,"2026-11-01 written formula, calculator form, held at 500, whole number",written_calc_2026-11-01,0,271,271,271,reproduced by A and B
+314,Table of the figures recited in CAQM's orders,2026-11-02 CPCB's 4 PM bulletin,bulletin_2026-11-02,0,324,324,324,reproduced by A and B
+315,Table of the figures recited in CAQM's orders,"2026-11-02 written formula, calculator form, held at 500, whole number",written_calc_2026-11-02,0,332,332,332,reproduced by A and B
+316,Table of the figures recited in CAQM's orders,2026-11-06 CPCB's 4 PM bulletin,bulletin_2026-11-06,0,382,382,382,reproduced by A and B
+317,Table of the figures recited in CAQM's orders,"2026-11-06 written formula, calculator form, held at 500, whole number",written_calc_2026-11-06,0,400,400,400,reproduced by A and B
+318,Table of the figures recited in CAQM's orders,2024-12-16 written formula to one decimal,written_calc_2024-12-16,1,400.1,400.1,400.1,reproduced by A and B
+319,Table of the figures recited in CAQM's orders,2026-11-06 written formula to one decimal,written_calc_2026-11-06,1,400.3,400.3,400.3,reproduced by A and B
+320,Table of the figures recited in CAQM's orders,2025-02-03 written formula to two decimals,written_calc_2025-02-03,2,285.89,285.89,285.89,reproduced by A and B
+321,Table of the figures recited in CAQM's orders,2025-05-16 written formula to two decimals,written_calc_2025-05-16,2,276.74,276.74,276.74,reproduced by A and B
+322,Conclusion of Comparative Analysis No. 2,CAQM figures that are a daily or 4 PM figure,caqm_comparable,0,28,28,28,reproduced by A and B
+323,Conclusion of Comparative Analysis No. 2,"of those, figures equal to CPCB's 4 PM bulletin",caqm_equal_to_bulletin,0,28,28,28,reproduced by A and B
+324,Conclusion of Comparative Analysis No. 2,"of those, days the written formula (unrounded) is higher than the bulletin",caqm_written_higher,0,25,25,25,reproduced by A and B
+325,Conclusion of Comparative Analysis No. 2,"of those, days the written formula (whole number) falls in the band of a higher GRAP stage",caqm_higher_grap_band,0,5,5,5,reproduced by A and B
+326,"Findings, fourth item",CAQM figures that are a daily or 4 PM figure,caqm_comparable,0,28,28,28,reproduced by A and B
+327,"Findings, fourth item","of those, figures equal to CPCB's 4 PM bulletin",caqm_equal_to_bulletin,0,28,28,28,reproduced by A and B
+328,"Findings, fourth item","of those, days the written formula (unrounded) is higher than the bulletin",caqm_written_higher,0,25,25,25,reproduced by A and B
+329,"Findings, fourth item","of those, days the written formula (whole number) falls in the band of a higher GRAP stage",caqm_higher_grap_band,0,5,5,5,reproduced by A and B
+330,Conclusion of Comparative Analysis No. 2,"of those, days the written formula (unrounded) is marginally lower than the bulletin",caqm_written_lower,0,3,3,3,reproduced by A and B
+331,Conclusion of Comparative Analysis No. 2,"2025-01-08 bulletin, one of the five",bulletin_2025-01-08,0,297,297,297,reproduced by A and B
+332,Conclusion of Comparative Analysis No. 2,"2025-01-08 written formula, one of the five",written_calc_2025-01-08,0,303,303,303,reproduced by A and B
+333,Conclusion of Comparative Analysis No. 2,"2025-01-15 bulletin, one of the five",bulletin_2025-01-15,0,386,386,386,reproduced by A and B
+334,Conclusion of Comparative Analysis No. 2,"2025-01-15 written formula, one of the five",written_calc_2025-01-15,0,413,413,413,reproduced by A and B
+335,Conclusion of Comparative Analysis No. 2,"2025-01-17 bulletin, one of the five",bulletin_2025-01-17,0,289,289,289,reproduced by A and B
+336,Conclusion of Comparative Analysis No. 2,"2025-01-17 written formula, one of the five",written_calc_2025-01-17,0,309,309,309,reproduced by A and B
+337,Conclusion of Comparative Analysis No. 2,"2025-12-13 bulletin, one of the five",bulletin_2025-12-13,0,431,431,431,reproduced by A and B
+338,Conclusion of Comparative Analysis No. 2,"2025-12-13 written formula, one of the five",written_calc_2025-12-13,0,465,465,465,reproduced by A and B
+339,Conclusion of Comparative Analysis No. 2,"2026-01-17 bulletin, one of the five",bulletin_2026-01-17,0,400,400,400,reproduced by A and B
+340,Conclusion of Comparative Analysis No. 2,"2026-01-17 written formula, one of the five",written_calc_2026-01-17,0,441,441,441,reproduced by A and B
+341,Conclusion of Comparative Analysis No. 2,"5 January 2025, written formula",written_calc_2025-01-05,0,354,354,354,reproduced by A and B
